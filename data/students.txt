@@ -1,0 +1,2 @@
+STU1001,fvgdxhg,ewfdgyh@gmail.com,8795467893,cse,22,F,89.0,APPROVED
+STU1001,jhghfhg,hjfdhf@gmail.com,7678956789,CSE,23,Male,89.0,PENDING
