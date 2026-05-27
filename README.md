@@ -125,16 +125,16 @@ The file is created automatically on first registration. Do not edit it manually
 ## 🎨 UI Overview
 
 ```
-┌─────────────────────────────────────────────────────┐
-│  🎓  Student Admission Portal                        │  ← Header
-├───────────────┬─────────────────────────────────────┤
-│  📊 Dashboard │                                     │
-│  📝 Register  │        Active Panel                 │
-│  👥 View All  │        (swaps on click)             │
-│  🔍 Search    │                                     │
-│  ✅ Update    │                                     │
-│  🗑 Delete    │                                     │
-└───────────────┴─────────────────────────────────────┘
+┌──────────────────────────────────────────────────┐
+│  🎓  Student Admission Portal                    |     ← Header
+├──────────────┬────────────────────────────────────┤
+│ 📊 Dashboard │                                    │
+│ 📝 Register  │        Active Panel                │
+│ 👥 View All  │        (swaps on click)            │
+│ 🔍 Search    │                                    │
+│ ✅ Update    │                                    │
+│ 🗑 Delete     |                                    │
+└──────────────┴────────────────────────────────────┘
    Sidebar          Content Area (CardLayout)
 ```
 
